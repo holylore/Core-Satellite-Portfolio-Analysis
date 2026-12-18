@@ -29,7 +29,7 @@ The notebook reads the two CSV files from the `data` folder. Both files are samp
 2. Install the libraries:
 
    ```
-   pip install numpy pandas yfinance scipy matplotlib
+   pip install -r requirements.txt
    ```
 
 3. Keep the `data` folder next to the notebook, with `transactions.csv` and `kill_switch.csv` inside it.
